@@ -1,0 +1,1 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { contrastRatio } from './contrast.mjs'; test('WCAG 2.2 AA contrast math', () => { assert.equal(contrastRatio('#000000', '#FFFFFF'), 21); assert.ok(contrastRatio('#141413', '#F7F5F0') >= 15); });
